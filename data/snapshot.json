@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 04:30:52 KST",
+  "updated_at": "2026-11-28 13:35:37 KST",
   "macro": {
     "fx_usd_krw": {
       "value": 1342.7,
@@ -72,7 +72,7 @@
     },
     "finance": {
       "volatility_30d": 1.9,
-      "change_pct": -0.57,
+      "change_pct": -0.19,
       "ticker": "091170.KS",
       "source": "yfinance"
     },
