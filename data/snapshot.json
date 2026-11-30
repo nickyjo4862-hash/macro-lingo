@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 09:26:05 KST",
+  "updated_at": "2026-11-30 22:47:03 KST",
   "macro": {
     "fx_usd_krw": {
       "value": 1342.7,
@@ -26,13 +26,13 @@
       "source": "ECOS"
     },
     "us_10y": {
-      "value": 4.85,
-      "date": "2026-11-25",
+      "value": 4.94,
+      "date": "2026-11-27",
       "source": "FRED"
     },
     "vix": {
-      "value": 26.8,
-      "date": "2026-11-26",
+      "value": 23.81,
+      "date": "2026-11-27",
       "source": "FRED"
     },
     "us_fed_rate": {
@@ -46,8 +46,8 @@
       "source": "FRED"
     },
     "dxy": {
-      "value": 123.5978,
-      "date": "2026-11-20",
+      "value": 123.9881,
+      "date": "2026-11-27",
       "source": "FRED"
     }
   },
