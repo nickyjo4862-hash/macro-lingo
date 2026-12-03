@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-02 09:14:00 KST",
+  "updated_at": "2026-12-03 11:35:42 KST",
   "macro": {
     "fx_usd_krw": {
-      "value": 1333.7,
-      "date": "20261201",
+      "value": 1324.7,
+      "date": "20261202",
       "unit": "원",
       "source": "ECOS"
     },
@@ -14,25 +14,25 @@
       "source": "ECOS"
     },
     "kr_3y_bond": {
-      "value": 3.695,
-      "date": "20261201",
+      "value": 3.713,
+      "date": "20261202",
       "unit": "연%",
       "source": "ECOS"
     },
     "kospi": {
-      "value": 5284.58,
-      "date": "20261201",
+      "value": 5348.86,
+      "date": "20261202",
       "unit": "1980.01.04=100 ",
       "source": "ECOS"
     },
     "us_10y": {
-      "value": 4.93,
-      "date": "2026-11-30",
+      "value": 5.06,
+      "date": "2026-12-01",
       "source": "FRED"
     },
     "vix": {
-      "value": 21.96,
-      "date": "2026-11-30",
+      "value": 19.26,
+      "date": "2026-12-01",
       "source": "FRED"
     },
     "us_fed_rate": {
@@ -41,8 +41,8 @@
       "source": "FRED"
     },
     "wti_oil": {
-      "value": 82.24,
-      "date": "2026-11-24",
+      "value": 86.72,
+      "date": "2026-12-01",
       "source": "FRED"
     },
     "dxy": {
@@ -53,38 +53,38 @@
   },
   "sectors": {
     "defense": {
-      "volatility_30d": 4.02,
-      "change_pct": 0.74,
+      "volatility_30d": 4.25,
+      "change_pct": 7.51,
       "ticker": "449450.KS",
       "source": "yfinance"
     },
     "tech": {
-      "volatility_30d": 5.78,
-      "change_pct": 1.49,
+      "volatility_30d": 5.76,
+      "change_pct": 3.76,
       "ticker": "091160.KS",
       "source": "yfinance"
     },
     "energy": {
-      "volatility_30d": 3.35,
-      "change_pct": -0.85,
+      "volatility_30d": 3.34,
+      "change_pct": 4.09,
       "ticker": "117460.KS",
       "source": "yfinance"
     },
     "finance": {
-      "volatility_30d": 1.92,
-      "change_pct": -0.07,
+      "volatility_30d": 1.91,
+      "change_pct": 0.66,
       "ticker": "091170.KS",
       "source": "yfinance"
     },
     "bio": {
-      "volatility_30d": 2.67,
-      "change_pct": -1.06,
+      "volatility_30d": 2.65,
+      "change_pct": 2.89,
       "ticker": "244580.KS",
       "source": "yfinance"
     },
     "consumer": {
-      "volatility_30d": 3.83,
-      "change_pct": 1.21,
+      "volatility_30d": 3.87,
+      "change_pct": 3.33,
       "ticker": "102780.KS",
       "source": "yfinance"
     }
