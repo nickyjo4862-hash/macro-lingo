@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-07 23:09:39 KST",
+  "updated_at": "2026-12-08 08:09:51 KST",
   "macro": {
     "fx_usd_krw": {
-      "value": 1321.0,
-      "date": "20261204",
+      "value": 1317.3,
+      "date": "20261207",
       "unit": "원",
       "source": "ECOS"
     },
@@ -14,14 +14,14 @@
       "source": "ECOS"
     },
     "kr_3y_bond": {
-      "value": 3.714,
-      "date": "20261204",
+      "value": 3.707,
+      "date": "20261207",
       "unit": "연%",
       "source": "ECOS"
     },
     "kospi": {
-      "value": 5241.55,
-      "date": "20261204",
+      "value": 5223.94,
+      "date": "20261207",
       "unit": "1980.01.04=100 ",
       "source": "ECOS"
     },
@@ -54,37 +54,37 @@
   "sectors": {
     "defense": {
       "volatility_30d": 4.28,
-      "change_pct": -0.56,
+      "change_pct": 0.56,
       "ticker": "449450.KS",
       "source": "yfinance"
     },
     "tech": {
-      "volatility_30d": 5.86,
-      "change_pct": -2.98,
+      "volatility_30d": 5.79,
+      "change_pct": 2.39,
       "ticker": "091160.KS",
       "source": "yfinance"
     },
     "energy": {
-      "volatility_30d": 3.38,
-      "change_pct": 1.87,
+      "volatility_30d": 3.54,
+      "change_pct": 5.79,
       "ticker": "117460.KS",
       "source": "yfinance"
     },
     "finance": {
-      "volatility_30d": 1.72,
-      "change_pct": 0.1,
+      "volatility_30d": 1.78,
+      "change_pct": 2.72,
       "ticker": "091170.KS",
       "source": "yfinance"
     },
     "bio": {
-      "volatility_30d": 2.79,
-      "change_pct": -0.58,
+      "volatility_30d": 2.82,
+      "change_pct": 3.29,
       "ticker": "244580.KS",
       "source": "yfinance"
     },
     "consumer": {
-      "volatility_30d": 3.95,
-      "change_pct": 0.33,
+      "volatility_30d": 3.92,
+      "change_pct": 2.16,
       "ticker": "102780.KS",
       "source": "yfinance"
     }
