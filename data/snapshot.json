@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-08 20:20:51 KST",
+  "updated_at": "2026-12-09 04:56:07 KST",
   "macro": {
     "fx_usd_krw": {
-      "value": 1317.3,
-      "date": "20261207",
+      "value": 1315.2,
+      "date": "20261208",
       "unit": "원",
       "source": "ECOS"
     },
@@ -14,20 +14,20 @@
       "source": "ECOS"
     },
     "kr_3y_bond": {
-      "value": 3.707,
-      "date": "20261207",
+      "value": 3.695,
+      "date": "20261208",
       "unit": "연%",
       "source": "ECOS"
     },
     "kospi": {
-      "value": 5223.94,
-      "date": "20261207",
+      "value": 5328.41,
+      "date": "20261208",
       "unit": "1980.01.04=100 ",
       "source": "ECOS"
     },
     "us_10y": {
       "value": 5.01,
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "FRED"
     },
     "vix": {
@@ -53,38 +53,38 @@
   },
   "sectors": {
     "defense": {
-      "volatility_30d": 4.28,
-      "change_pct": 0.56,
+      "volatility_30d": 4.26,
+      "change_pct": -0.66,
       "ticker": "449450.KS",
       "source": "yfinance"
     },
     "tech": {
-      "volatility_30d": 5.79,
-      "change_pct": 2.39,
+      "volatility_30d": 5.57,
+      "change_pct": -2.11,
       "ticker": "091160.KS",
       "source": "yfinance"
     },
     "energy": {
-      "volatility_30d": 3.54,
-      "change_pct": 5.79,
+      "volatility_30d": 3.5,
+      "change_pct": 0.62,
       "ticker": "117460.KS",
       "source": "yfinance"
     },
     "finance": {
-      "volatility_30d": 1.78,
-      "change_pct": 2.72,
+      "volatility_30d": 1.74,
+      "change_pct": 0.77,
       "ticker": "091170.KS",
       "source": "yfinance"
     },
     "bio": {
-      "volatility_30d": 2.82,
-      "change_pct": 3.29,
+      "volatility_30d": 2.8,
+      "change_pct": -0.31,
       "ticker": "244580.KS",
       "source": "yfinance"
     },
     "consumer": {
-      "volatility_30d": 3.92,
-      "change_pct": 2.16,
+      "volatility_30d": 3.67,
+      "change_pct": -1.28,
       "ticker": "102780.KS",
       "source": "yfinance"
     }
