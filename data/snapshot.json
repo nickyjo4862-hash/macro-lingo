@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 17:40:54 KST",
+  "updated_at": "2026-12-16 23:34:05 KST",
   "macro": {
     "fx_usd_krw": {
       "value": 1321.5,
@@ -26,8 +26,8 @@
       "source": "ECOS"
     },
     "us_10y": {
-      "value": 4.86,
-      "date": "2026-12-14",
+      "value": 4.84,
+      "date": "2026-12-15",
       "source": "FRED"
     },
     "vix": {
@@ -41,8 +41,8 @@
       "source": "FRED"
     },
     "wti_oil": {
-      "value": 84.21,
-      "date": "2026-12-08",
+      "value": 77.73,
+      "date": "2026-12-15",
       "source": "FRED"
     },
     "dxy": {
