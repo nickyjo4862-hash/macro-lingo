@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 13:34:22 KST",
+  "updated_at": "2026-12-16 06:47:04 KST",
   "macro": {
     "fx_usd_krw": {
-      "value": 1331.5,
-      "date": "20261214",
+      "value": 1321.5,
+      "date": "20261215",
       "unit": "원",
       "source": "ECOS"
     },
@@ -14,25 +14,25 @@
       "source": "ECOS"
     },
     "kr_3y_bond": {
-      "value": 3.661,
-      "date": "20261214",
+      "value": 3.651,
+      "date": "20261215",
       "unit": "연%",
       "source": "ECOS"
     },
     "kospi": {
-      "value": 5131.24,
-      "date": "20261214",
+      "value": 5010.04,
+      "date": "20261215",
       "unit": "1980.01.04=100 ",
       "source": "ECOS"
     },
     "us_10y": {
-      "value": 4.88,
-      "date": "2026-12-11",
+      "value": 4.86,
+      "date": "2026-12-14",
       "source": "FRED"
     },
     "vix": {
-      "value": 23.25,
-      "date": "2026-12-11",
+      "value": 24.61,
+      "date": "2026-12-14",
       "source": "FRED"
     },
     "us_fed_rate": {
@@ -53,38 +53,38 @@
   },
   "sectors": {
     "defense": {
-      "volatility_30d": 4.1,
-      "change_pct": -1.62,
+      "volatility_30d": 4.08,
+      "change_pct": -1.19,
       "ticker": "449450.KS",
       "source": "yfinance"
     },
     "tech": {
-      "volatility_30d": 5.49,
-      "change_pct": -0.72,
+      "volatility_30d": 5.51,
+      "change_pct": 3.07,
       "ticker": "091160.KS",
       "source": "yfinance"
     },
     "energy": {
-      "volatility_30d": 3.41,
-      "change_pct": -1.11,
+      "volatility_30d": 3.33,
+      "change_pct": -0.14,
       "ticker": "117460.KS",
       "source": "yfinance"
     },
     "finance": {
       "volatility_30d": 2.38,
-      "change_pct": -6.91,
+      "change_pct": 0.65,
       "ticker": "091170.KS",
       "source": "yfinance"
     },
     "bio": {
-      "volatility_30d": 3.14,
-      "change_pct": 0.98,
+      "volatility_30d": 3.2,
+      "change_pct": -2.86,
       "ticker": "244580.KS",
       "source": "yfinance"
     },
     "consumer": {
-      "volatility_30d": 3.71,
-      "change_pct": -2.55,
+      "volatility_30d": 3.7,
+      "change_pct": 0.81,
       "ticker": "102780.KS",
       "source": "yfinance"
     }
