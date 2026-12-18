@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 11:15:31 KST",
+  "updated_at": "2026-12-18 16:47:20 KST",
   "macro": {
     "fx_usd_krw": {
       "value": 1350.8,
@@ -31,8 +31,8 @@
       "source": "FRED"
     },
     "vix": {
-      "value": 23.77,
-      "date": "2026-12-16",
+      "value": 20.38,
+      "date": "2026-12-17",
       "source": "FRED"
     },
     "us_fed_rate": {
