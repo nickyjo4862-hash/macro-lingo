@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18 20:54:02 KST",
+  "updated_at": "2026-12-19 00:00:38 KST",
   "macro": {
     "fx_usd_krw": {
-      "value": 1350.8,
-      "date": "20261217",
+      "value": 1349.9,
+      "date": "20261218",
       "unit": "원",
       "source": "ECOS"
     },
@@ -14,20 +14,20 @@
       "source": "ECOS"
     },
     "kr_3y_bond": {
-      "value": 3.656,
-      "date": "20261217",
+      "value": 3.67,
+      "date": "20261218",
       "unit": "연%",
       "source": "ECOS"
     },
     "kospi": {
-      "value": 5153.66,
-      "date": "20261217",
+      "value": 5150.48,
+      "date": "20261218",
       "unit": "1980.01.04=100 ",
       "source": "ECOS"
     },
     "us_10y": {
-      "value": 4.9,
-      "date": "2026-12-16",
+      "value": 4.99,
+      "date": "2026-12-17",
       "source": "FRED"
     },
     "vix": {
@@ -38,11 +38,6 @@
     "us_fed_rate": {
       "value": 3.88,
       "date": "2026-11-01",
-      "source": "FRED"
-    },
-    "wti_oil": {
-      "value": 77.73,
-      "date": "2026-12-15",
       "source": "FRED"
     },
     "dxy": {
