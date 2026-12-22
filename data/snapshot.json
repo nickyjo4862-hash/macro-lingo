@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 01:41:31 KST",
+  "updated_at": "2026-12-22 07:57:15 KST",
   "macro": {
     "fx_usd_krw": {
       "value": 1340.9,
@@ -53,38 +53,38 @@
   },
   "sectors": {
     "defense": {
-      "volatility_30d": 3.74,
-      "change_pct": 5.42,
+      "volatility_30d": 3.65,
+      "change_pct": 2.33,
       "ticker": "449450.KS",
       "source": "yfinance"
     },
     "tech": {
-      "volatility_30d": 4.86,
-      "change_pct": -3.36,
+      "volatility_30d": 4.94,
+      "change_pct": -5.79,
       "ticker": "091160.KS",
       "source": "yfinance"
     },
     "energy": {
       "volatility_30d": 2.99,
-      "change_pct": -0.58,
+      "change_pct": -0.49,
       "ticker": "117460.KS",
       "source": "yfinance"
     },
     "finance": {
-      "volatility_30d": 2.3,
-      "change_pct": 0.74,
+      "volatility_30d": 2.29,
+      "change_pct": 0.0,
       "ticker": "091170.KS",
       "source": "yfinance"
     },
     "bio": {
-      "volatility_30d": 3.05,
-      "change_pct": 0.42,
+      "volatility_30d": 3.06,
+      "change_pct": -0.24,
       "ticker": "244580.KS",
       "source": "yfinance"
     },
     "consumer": {
-      "volatility_30d": 3.39,
-      "change_pct": -1.92,
+      "volatility_30d": 3.41,
+      "change_pct": -2.86,
       "ticker": "102780.KS",
       "source": "yfinance"
     }
