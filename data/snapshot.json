@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 16:46:38 KST",
+  "updated_at": "2026-12-29 22:31:32 KST",
   "macro": {
     "fx_usd_krw": {
       "value": 1336.7,
@@ -20,14 +20,14 @@
       "source": "ECOS"
     },
     "kospi": {
-      "value": 5139.09,
-      "date": "20261228",
+      "value": 5238.44,
+      "date": "20261229",
       "unit": "1980.01.04=100 ",
       "source": "ECOS"
     },
     "us_10y": {
       "value": 5.04,
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "source": "FRED"
     },
     "vix": {
