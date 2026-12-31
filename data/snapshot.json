@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 03:41:07 KST",
+  "updated_at": "2026-12-31 11:34:24 KST",
   "macro": {
     "fx_usd_krw": {
       "value": 1334.8,
@@ -15,7 +15,7 @@
     },
     "kr_3y_bond": {
       "value": 3.662,
-      "date": "20261230",
+      "date": "20261231",
       "unit": "연%",
       "source": "ECOS"
     },
