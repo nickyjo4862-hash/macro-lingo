@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 11:34:24 KST",
+  "updated_at": "2026-12-31 19:00:29 KST",
   "macro": {
     "fx_usd_krw": {
       "value": 1334.8,
@@ -31,8 +31,8 @@
       "source": "FRED"
     },
     "vix": {
-      "value": 15.55,
-      "date": "2026-12-29",
+      "value": 16.82,
+      "date": "2026-12-30",
       "source": "FRED"
     },
     "wti_oil": {
